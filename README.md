@@ -39,10 +39,10 @@ mvn clean compile
 ## 🎯 Copilot Agent Demo Scenarios & Expected Results
 
 ### Scenario 1: Tracing Workflows & Business Logic (`acquire-codebase-knowledge`)
-Demonstrate how the agent traces operations across multiple files and understands the rules applied.
+Demonstrate how the agent traces operations across multiple files and maps out all application flows and use cases.
 
 * **Example Prompt:**
-  > `@workspace Trace the user registration workflow from UserController to database saving and explain the business rules applied. Use the acquire-codebase-knowledge skill to generate the docs.`
+  > `@workspace Scan the repository, discover all use cases and end-to-end data flows present in the codebase, and document them. Explain the business rules, validations, and integrations for each flow. Use the acquire-codebase-knowledge skill to generate the documentation.`
 * **Expected Result:**
   1. The agent executes `scan.py` (which it finds in `.agents/skills/acquire-codebase-knowledge/scripts/scan.py`).
   2. The agent generates **7 markdown files** under `docs/codebase/`:
