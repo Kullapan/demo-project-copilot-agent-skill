@@ -1,0 +1,20 @@
+# Maven target directory
+target/
+
+# IDE configurations
+.idea/
+*.iml
+*.iws
+*.ipr
+.settings/
+.classpath
+.project
+.factorypath
+.springBeans
+.sts4-cache
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
